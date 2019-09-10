@@ -4,4 +4,4 @@ Processing ist ein Dialekt einer Programmiersprache namens Java; die Sprachsynta
 P5js (sprich processing; js für javascript) verwendet Javascript, womit nun ein Arbeiten innerhalb des Web-Browsers möglich ist. Falls ihr bereits Erfahrung mit Processing hattet, dann ist dieser [Transition Guide](https://github.com/processing/p5.js/wiki/Processing-transition) recht praktisch.
 ## Inspiration
 Die Szene zeichnet sich durch Experimentierfreudigkeit aus, kombiniert mit den Open Source und Sharing Gedanken. Auf dem Netz finden sich viele Tutorials und Beispielcode. [Open Processing](https://www.openprocessing.org)
-[[https://raw.githubusercontent.com/hzuellig/Creative_Coding/master/wiki_images/screenshot_proj.png?token=ACLYI4JU4VZXOOIX2ECBYNK5QDOPS]]
+![Screenshot Open Processing](https://raw.githubusercontent.com/hzuellig/Creative_Coding/master/wiki_images/screenshot_proj.png?token=ACLYI4JU4VZXOOIX2ECBYNK5QDOPS)
