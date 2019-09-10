@@ -1,0 +1,5 @@
+====== Intro ======
+In diesem Modul arbeitest du mit JavaScript (P5js) und bekommst einen Einblick in Creative Coding. Dieses aktuelle Gebiet schlägt eine Brücke zwischen Gestaltung und Code und beinhaltet das Erzeugen von Bildern durch Algorithmen. Der Reiz der Arbeit besteht im Wechsel zwischen visueller Erscheinung und regelhafter Beschreibung. \\
+Die Arbeitsumgebung P5js wurde mit dem Ziel entwickelt, Gestaltenden zu ermöglichen, Code als Gestaltungsinstrument zu nutzen.
+Processing ist ein Dialekt einer Programmiersprache namens Java; die Sprachsyntax ist fast identisch, aber Processing fügt benutzerdefinierte Funktionen in Bezug auf Grafik und Interaktion hinzu. Processing läuft auf Windows, Mac und Linux, allerdings muss dein Code bei jeder Änderung kompiliert werden. \\
+P5js (sprich processing; js für javascript) verwendet Javascript, womit nun ein Arbeiten innerhalb des Web-Browsers möglich ist. Falls ihr bereits Erfahrung mit Processing hattet, dann ist dieser [[https://github.com/processing/p5.js/wiki/Processing-transition|Transition guide]] recht praktisch.
