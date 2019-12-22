@@ -1,8 +1,8 @@
 # Ressourcen
-* https://p5js.org/|Online Referenz p5js
-* https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA|Video Tutorials für Beginner
-* https://editor.p5js.org|Online Editor
-* https://atom.io|Atom Text Editor
+* (https://p5js.org/|Online Referenz) [p5js]
+* (https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) [Video Tutorials für Beginner]
+* (https://editor.p5js.org) [Online Editor]
+* (https://atom.io) [Atom Text Editor]
 
 # Bücher 
 * Getting Started with Processing (https://www.oreilly.com/library/view/make-getting-started/9781457186769/)
