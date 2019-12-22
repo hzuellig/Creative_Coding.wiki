@@ -55,8 +55,8 @@ Im Zweifelsfall ist die Online-Referenz eine Hilfe, um weitere Erklärungen zur 
 [Befehl ellipse()](https://p5js.org/reference/#/p5/ellipse)
 
 ### Übung 3
-Zeichnet einen grossen Kreis in die Mitte der canvas und zwei weitere kleine Kreise, die halb so gross sind.
-[[images/Kreise.png]]
+Zeichnet einen grossen Kreis in die Mitte der canvas und zwei weitere kleine Kreise, die halb so gross sind.<br/>
+[[images/kreise.png \| height=300px]]
 
 ### Übung 4
 Zu zweit: Lest den Befehl für ein Rechteck rect() und ein Dreieck triangle() nach.
@@ -68,4 +68,62 @@ Alle Zeichenbefehle gehören übrigens in die `draw` Funktion.
 Wechselt die Reihenfolge der Zeichnungsbefehle. Was passiert und was könnt ihr daraus schliessen?
 Welche Stile haben die Formen (Farbe der Füllung und Umrandung)?
 (http://processing.internauta.ch/index.html#tag1)
+
+## Stile
+Die Objekte, die wir bisher gezeichnet haben, besitzen meist eine Konturlinie und sind weiss gefüllt. Beide Voreinstellungen können verändert werden.
+### Konturlinien
+
+`strokeWeight(10);`
+
+Möchtest du, dass das Objekt gar keine Konturlinie hat, kannst du das so angeben:
+
+`noStroke();`
+
+Alle Angaben zu Objektstil  müssen ausgeführt werden, bevor das Objekt auf den Canvas gezeichnet wird!
+Diese Stilangaben sind so lange gültig, bis du sie durch neue Definitionen ersetzt, d.h. überschreibst.
+
+Die Befehle zur Definition der Stile findest du auf der Referenz in der Sektion Color:
+(https://p5js.org/reference/)
+
+### Übung 5
+Verändere deine Zeichnung aus Übung 4 und gib jeder Form eine andere Konturlinie. 
+
+## Füllung
+### Grauwerte
+Bisher war der Hintergrund immer hellgrau, die Striche immer schwarz und die Füllung immer weiss. Um das zu ändern, können wir die Funktionen `background()`, `fill()` und `stroke()` verwenden. Die Werte der Argumente liegen im Bereich von 0 bis 255, wobei 255 weiss, 128 mittelgrau und 0 schwarz ist.
+
+Zeichnen wir drei Ellipsen mit unterschiedlichen Grautönen. Beachtet auch hier, derjenige Wert, der VOR dem Zeichnen definiert wurde, bestimmt das Aussehen der Form.
+
+`background(255);`
+`fill(205); // Light grey`
+`ellipse(150, 150, 100, 60);`
+`fill(153); // Medium gray`
+`ellipse(200, -40, 320, 320);`
+`fill(102); // Dark gray`
+`ellipse(350, 90, 200, 200);`
+
+### Farben
+Um Farben zu erzeugen können wir mit drei Argumenten die roten, grünen und blauen Anteile einer Farbe angeben. Die Farben beziehen sich auf RGB. Die drei Zahlen sind für die Werte von rot, grün und blau. Sie reichen von 0 bis 255. Versuchen wir es mit einer türkisfarbenen Farbe:
+
+
+`fill(0, 128, 128);`
+
+### Transparenz
+Wir können sogar einen vierten Parameter hinzufügen, der die Transparenz steuert. Der Alpha-Wert reicht von 0 bis 255. 
+
+`fill(0, 128, 128, 100);`
+
+**Hier noch einmal zusammenfassend erklärt:**
+* `fill(0)`  Mit einem Argument ergibt sich ein Wert zwischen schwarz und weiss
+* `fill(255,0,0)` Mit drei Argumenten bezieht sich die erste Angabe auf den Rotwert, die zweite auf den Grünwert, die dritte auf den Blauwert
+* `fill(255,0,0, 100)` Mit vier Argumenten bezieht sich die erste Angabe auf den Rotwert, die zweite auf den Grünwert, die dritte auf den Blauwert und die vierte auf die Transparenz.
+
+Analog zu `fill(0)` funktionieren auch `background(0)` oder `stroke(0)`. 
+* `fill(0)` definiert die Füllung einer Form
+* `background(0)` definiert die Farbe des ganzen Hintergrunds und zeichnet den Hintergrund
+* `stroke(0)` definiert die Farbe einer Konturlinie
+
+### Übung 6
+Benutze die gelernten Befehle, um dieselbe Form drei Mal mit unterschiedlichen Stilen zu zeichnen. 
+Zum Beispiel einmal weiss ohne Konturlinie, einmal farbig mit dicker Kontur und einmal transparent.
 
