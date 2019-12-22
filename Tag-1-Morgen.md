@@ -131,10 +131,11 @@ Zum Beispiel einmal weiss ohne Konturlinie, einmal farbig mit dicker Kontur und 
 Du kennst nun bereits Befehle zum Zeichnen von verschiedenen Formen und zum Erzeugen von verschiedenen Farbstilen. 
 Am Anfang braucht man ein bisschen Übung, um sich im Koordinatensystem zurecht zu finden. Es hilft, sich die Formen auf Papier aufzuzeichnen! 
 Tangram ist ein altes chinesiches Legespiel. Das Spiel besteht aus sieben Grundformen, aus denen eine unendliche Anzahl von Legefiguren konstruiert werden können. Die sieben Steine und Beispiele von Legeformen:
-[[images/Tangram1.png]]
+[[images/img_5011.jpg\| height=400px]]
+[[images/Tangram1.png\| height=400px]]
 [[images/06_tangram-p6.jpg]]
 ### Übung 7
-  * Zeichnet eine der Tangram Formationen aus den Abbildungen oben. Überlege dir, wo die Koordinaten liegen, wenn du von einem Quadrat von 600*600 ausgehst.  Zeichne die Formation aus den sieben Grundformen des Tangram Spiels, nicht aus Linien. 
+  * Zeichnet eine der Tangram Formationen aus den Abbildungen oben. Überlege dir zuerst, wo die Koordinaten liegen, wenn du von einem Quadrat von 600*600 ausgehst.  Zeichne die Formation aus den sieben Grundformen des Tangram Spiels, nicht aus Linien. **Zeichne die Formation zuerst auf ein Papier mit Gitternetz und schreibe dir die Koordinaten auf.**
    Die für die schwarzen Formen benötigten Befehle sind `triangle()`, `rect()`, `quad()`.
 	Du findest alle in der Referenz beschrieben. https://p5js.org/reference/ Alternativ kannst du auch online nach Tangram Formen suchen und deine Wahl mit Code zeichnen. 
   * Zusatz Challenge 1: ersetze die fixen Koordinaten mit Angaben in Abhängigkeit der Variablen width und height. Verändere die Canvas Grösse um zu testen, ob dein Code funktioniert.
