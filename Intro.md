@@ -56,7 +56,7 @@ Im Zweifelsfall ist die Online-Referenz eine Hilfe, um weitere Erklärungen zur 
 
 ### Übung 3
 Zeichnet einen grossen Kreis in die Mitte der canvas und zwei weitere kleine Kreise, die halb so gross sind.
-[[images/kreise.png]]
+[[images/kreise.png=250x250]]
 
 ### Übung 4
 Zu zweit: Lest den Befehl für ein Rechteck rect() und ein Dreieck triangle() nach.
