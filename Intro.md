@@ -14,6 +14,7 @@ Mit dem Live-Editor kann man eigene Programme (aka Sketches) direkt im Browser a
 ## Punkte
 
 Zuerst zeichnen wir einen einfachen Punkt, der eine Fläche von 1px abdeckt. Wir werden daher die Funktion `point()` verwenden. Der Nullpunkt unseres Koordinatensystems liegt in der linken oberen Ecke.
+[[images/Koordinatensystem.jpg]]
 Zeichnen eines Punktes bei horizontalen 320px (gemessen von oben links) und bei vertikalen 240px Punkten.
 
 `point(310,230);`
@@ -31,7 +32,7 @@ Wir können geometrische Formen mit Code zeichnen, indem wir Funktionen wie `lin
 `line()` zum Beispiel benötigt, die x- und die y- Koordinate vom Anfangs- und vom Endpunkt. Das macht vier Argumente die der Funktion `line()` übergeben werden müssen und zwar in dieser Reihenfolge: x1,y1,x2,y2. 
 
 Auf der Referenz Website von p5js findet ihr alle Befehle dokumentiert, die euch das Programm zur Verfügung stellt. 
-(Befehl line())[https://p5js.org/reference/#/p5/line]
+[Befehl line()](https://p5js.org/reference/#/p5/line)
 
 Um eine Linie zwischen den Koordinaten (0, 0) und (320, 240) zu zeichnen, versucht folgendes:
 
@@ -52,4 +53,4 @@ Zeichne einen Kreis. Kannst du die Argumente identifizieren?
 
 Im Zweifelsfall ist die Online-Referenz eine, um weitere Erklärungen zur Syntax zu erhalten.
 
-(Befehl ellipse())[https://p5js.org/reference/#/p5/ellipse]
+[Befehl ellipse()](https://p5js.org/reference/#/p5/ellipse)
