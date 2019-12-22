@@ -55,7 +55,7 @@ Im Zweifelsfall ist die Online-Referenz eine Hilfe, um weitere Erklärungen zur 
 [Befehl ellipse()](https://p5js.org/reference/#/p5/ellipse)
 
 ### Übung 3
-Zeichnet einen grossen Kreis in die Mitte der canvas und zwei weitere kleine Kreise, die halb so gross sind.
+Zeichnet einen grossen Kreis in die Mitte der canvas und zwei weitere kleine Kreise, die halb so gross sind.<br/>
 [[images/kreise.png \| height=300px]]
 
 ### Übung 4
