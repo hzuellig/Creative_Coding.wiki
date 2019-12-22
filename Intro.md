@@ -15,9 +15,9 @@ Mit dem Live-Editor kann man eigene Programme (aka Sketches) direkt im Browser a
 
 Zuerst zeichnen wir einen einfachen Punkt, der eine Fläche von 1px abdeckt. Wir werden daher die Funktion `point()` verwenden. Der Nullpunkt unseres Koordinatensystems liegt in der linken oberen Ecke.
 [[images/Koordinatensystem.jpg]]
-Zeichnen eines Punktes bei horizontalen 320px (gemessen von oben links) und bei vertikalen 240px Punkten.
+Zeichnen eines Punktes bei horizontalen 310px (gemessen von oben links) und bei vertikalen 310px Punkten.
 
-`point(310,230);`
+`point(310,310);`
 
 Wir können dies entweder in die `setup()` oder die `draw()` Funktion einfügen. Der Unterschied besteht darin, dass die Zeile innerhalb der `setup()` Funktion nur einmal beim Start ausgeführt wird. 
 [Beispiel 1](https://editor.p5js.org/hzuellig/sketches/qX9W3eZDc)
@@ -51,6 +51,21 @@ Probiere dies, um eine Ellipse zu zeichnen:
 
 Zeichne einen Kreis. Kannst du die Argumente identifizieren?
 
-Im Zweifelsfall ist die Online-Referenz eine, um weitere Erklärungen zur Syntax zu erhalten.
-
+Im Zweifelsfall ist die Online-Referenz eine Hilfe, um weitere Erklärungen zur Syntax zu erhalten.
 [Befehl ellipse()](https://p5js.org/reference/#/p5/ellipse)
+
+### Übung 3
+Zeichnet einen grossen Kreis in die Mitte der canvas und zwei weitere kleine Kreise, die halb so gross sind.
+[[images/Kreise.png]]
+
+### Übung 4
+Zu zweit: Lest den Befehl für ein Rechteck rect() und ein Dreieck triangle() nach.
+(https://p5js.org/reference/#/p5/rect|rect())
+(https://p5js.org/reference/#/p5/triangle|triangle())
+Welches sind die Parameter? In welcher Reihenfolge?
+Zeichnet einen schwarz/weiss Sketch, indem ihr eine Form auswählt (Linie/Ellipse/Rechteck) und wiederholt und dabei Grössen sowie Position variiert.
+Alle Zeichenbefehle gehören übrigens in die `draw` Funktion.
+Wechselt die Reihenfolge der Zeichnungsbefehle. Was passiert und was könnt ihr daraus schliessen?
+Welche Stile haben die Formen (Farbe der Füllung und Umrandung)?
+(http://processing.internauta.ch/index.html#tag1)
+
