@@ -20,3 +20,36 @@ Zeichnen eines Punktes bei horizontalen 320px (gemessen von oben links) und bei 
 
 Wir können dies entweder in die `setup()` oder die `draw()` Funktion einfügen. Der Unterschied besteht darin, dass die Zeile innerhalb der `setup()` Funktion nur einmal beim Start ausgeführt wird. 
 [Beispiel 1](https://editor.p5js.org/hzuellig/sketches/qX9W3eZDc)
+
+### Uebung 1
+
+Versucht ein Programm zu schreiben, das einen Punkt mit 10 Pixeln Randabstand in jede der vier Ecken setzt. Welches sind die Koordinaten der übrigen drei Eckpunkte?
+
+## Linien
+
+Wir können geometrische Formen mit Code zeichnen, indem wir Funktionen wie `line()`, `ellipse()`, `triangle()`, `rect()`, `arc()` verwenden. Die Funktionen stellt euch p5js zur Verfügung. Jede braucht spezielle Angaben, sogenannte Argumente.
+`line()` zum Beispiel benötigt, die x- und die y- Koordinate vom Anfangs- und vom Endpunkt. Das macht vier Argumente die der Funktion `line()` übergeben werden müssen und zwar in dieser Reihenfolge: x1,y1,x2,y2. 
+
+Auf der Referenz Website von p5js findet ihr alle Befehle dokumentiert, die euch das Programm zur Verfügung stellt. 
+(Befehl line())[https://p5js.org/reference/#/p5/line]
+
+Um eine Linie zwischen den Koordinaten (0, 0) und (320, 240) zu zeichnen, versucht folgendes:
+
+`line(0, 0, 320, 240);`
+
+### Uebung 2
+Versucht ein Kreuz auf den Bildschirm zu zeichnen, indem ihr eine zweite Linie zeichnet. 
+
+
+## Kreise
+
+Die Ellipsenfunktion zeichnet eine, wie wir es erwarten können, Ellipse auf den Bildschirm. Jede Funktion erwartet ihre Argumente auf eine etwas andere Art und Weise. Im Falle der Ellipse ist der erste Parameter die x-Koordinate der Ellipse, der zweite Parameter ist die y-Koordinate, der dritte Parameter ist die Breite der Ellipse und der letzte Parameter ist die Höhe der Ellipse. Achtung, es ist also nicht der Radius, sondern der Durchmesser – falls ihr einen Kreis zeichnen wollt.
+
+Probiere dies, um eine Ellipse zu zeichnen:
+`ellipse(50, 50, 100, 60);`
+
+Zeichne einen Kreis. Kannst du die Argumente identifizieren?
+
+Im Zweifelsfall ist die Online-Referenz eine, um weitere Erklärungen zur Syntax zu erhalten.
+
+(Befehl ellipse())[https://p5js.org/reference/#/p5/ellipse]
