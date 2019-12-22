@@ -129,7 +129,7 @@ Zum Beispiel einmal weiss ohne Konturlinie, einmal farbig mit dicker Kontur und 
 
 # Tangram
 Du kennst nun bereits Befehle zum Zeichnen von verschiedenen Formen und zum Erzeugen von verschiedenen Farbstilen. 
-Am Anfang braucht man ein bisschen Übung, um sich im Koordinatensystem zurecht zu finden. Es hilft, sich die Formen auf Papier aufzuzeichnen! 
+Am Anfang braucht man ein bisschen Übung, um sich im Koordinatensystem zurecht zu finden. Wir praktizieren das anhand von Tangram. Es hilft, sich die Formen zuerst auf Papier aufzuzeichnen! 
 Tangram ist ein altes chinesiches Legespiel. Das Spiel besteht aus sieben Grundformen, aus denen eine unendliche Anzahl von Legefiguren konstruiert werden können. Die sieben Steine und Beispiele von Legeformen:
 [[images/img_5011.jpg\| height=400px]]
 [[images/Tangram1.png\| height=400px]]
