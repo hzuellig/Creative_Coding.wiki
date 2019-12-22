@@ -94,13 +94,13 @@ Bisher war der Hintergrund immer hellgrau, die Striche immer schwarz und die Fü
 
 Zeichnen wir drei Ellipsen mit unterschiedlichen Grautönen. Beachtet auch hier, derjenige Wert, der VOR dem Zeichnen definiert wurde, bestimmt das Aussehen der Form.
 
-`background(255);`
-`fill(205); // Light grey`
-`ellipse(150, 150, 100, 60);`
-`fill(153); // Medium gray`
-`ellipse(200, -40, 320, 320);`
-`fill(102); // Dark gray`
-`ellipse(350, 90, 200, 200);`
+`background(255);`<br/>
+`fill(205); // Light grey`<br/>
+`ellipse(150, 150, 100, 60);`<br/>
+`fill(153); // Medium gray`<br/>
+`ellipse(200, -40, 320, 320);`<br/>
+`fill(102); // Dark gray`<br/>
+`ellipse(350, 90, 200, 200);`<br/>
 
 ### Farben
 Um Farben zu erzeugen können wir mit drei Argumenten die roten, grünen und blauen Anteile einer Farbe angeben. Die Farben beziehen sich auf RGB. Die drei Zahlen sind für die Werte von rot, grün und blau. Sie reichen von 0 bis 255. Versuchen wir es mit einer türkisfarbenen Farbe:
@@ -126,4 +126,17 @@ Analog zu `fill(0)` funktionieren auch `background(0)` oder `stroke(0)`.
 ### Übung 6
 Benutze die gelernten Befehle, um dieselbe Form drei Mal mit unterschiedlichen Stilen zu zeichnen. 
 Zum Beispiel einmal weiss ohne Konturlinie, einmal farbig mit dicker Kontur und einmal transparent.
+
+# Tangram
+Du kennst nun bereits Befehle zum Zeichnen von verschiedenen Formen und zum Erzeugen von verschiedenen Farbstilen. 
+Am Anfang braucht man ein bisschen Übung, um sich im Koordinatensystem zurecht zu finden. Es hilft, sich die Formen auf Papier aufzuzeichnen! 
+Tangram ist ein altes chinesiches Legespiel. Das Spiel besteht aus sieben Grundformen, aus denen eine unendliche Anzahl von Legefiguren konstruiert werden können. Die sieben Steine und Beispiele von Legeformen:
+[[images/Tangram1.png]]
+[[images/06_tangram-p6.jpg]]
+### Übung 7
+  * Zeichnet eine der Tangram Formationen aus den Abbildungen oben. Überlege dir, wo die Koordinaten liegen, wenn du von einem Quadrat von 600*600 ausgehst.  Zeichne die Formation aus den sieben Grundformen des Tangram Spiels, nicht aus Linien. 
+   Die für die schwarzen Formen benötigten Befehle sind `triangle()`, `rect()`, `quad()`.
+	Du findest alle in der Referenz beschrieben. https://p5js.org/reference/ Alternativ kannst du auch online nach Tangram Formen suchen und deine Wahl mit Code zeichnen. 
+  * Zusatz Challenge 1: ersetze die fixen Koordinaten mit Angaben in Abhängigkeit der Variablen width und height. Verändere die Canvas Grösse um zu testen, ob dein Code funktioniert.
+  * Zusatz Challenge 2: die Shapes ohne Linien zeichnen – auf mouseClick die Linien anzeigen.
 
