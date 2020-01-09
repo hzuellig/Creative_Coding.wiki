@@ -12,3 +12,13 @@ Mehr Informationen zum Variablen Scoping. https://p5js.org/examples/data-variabl
 ### Bedingungen kombinieren
 Manchmal ist es sinnvoll, mehrere Bedingungen auf einmal zu überprüfen. `if`-Anweisungen können verkettet werden, indem mit `else if` noch ein weitere Bedingung überprüft wird. Zwei Bedingungen können mit dem Zeichen && kombiniert werden. Beide Bedingungen innerhalb der Klammer (erster && zweiter) müssen wahr sein, um diesen Block auszuführen. Andernfalls geht es zum nächsten if und prüft, ob es wahr ist. Wenn ja, wird der Hintergrund grün. Wenn sich der Wert von mouseX ausserhalb des ersten und zweiten abgefragten Werte-Bereichs befindet, erst dann wird der Code-Block in der else Anweisung ausgeführt. Was passiert im oben gezeigten Sketch? Warum wird es im 3. Drittel nicht blau?<br/>
 [Beispiel](https://editor.p5js.org/hzuellig/sketches/t2pIELklE)
+
+### Export als Pixelbild .jpg oder .png
+
+### Export als SVG
+
+### Lokales Arbeiten, Atom Editor
+
+### Doppelte Schlaufen
+
+### Transformationen
