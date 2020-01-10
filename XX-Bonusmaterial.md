@@ -21,7 +21,7 @@ Die SVG Library https://github.com/zenozeng/p5.js-svg bietet die Möglichkeit, e
 [download](files/SVGExport.zip)
 
 ### Random
-[[images/annie_albers.jpg]]
+[[images/annie_albers.jpg]]<br/>
 Betrachtet einmal dieses Muster von Annie Albers. https://en.wikipedia.org/wiki/Anni_Albers <br/>
 Die Lebendigkeit und Schönheit des Musters entsteht durch ein einfaches Prinzip. Die Dreiecke sind im Raster einmal von der linken oberen Ecke des Rapports und einmal von der unteren rechten Ecke her gezeichnet. Die Abfolge erscheint jedoch nicht regelmässig. Beim Programmieren gibt es keinen richtigen Zufall, aber eine Funktion, die Zufall auf Basis der Zeit simuliert. https://p5js.org/reference/#/p5/random <br/>
 Hier findet ihr ein Beispiel, das mit simuliertem Zufall arbeitet. <br/>
@@ -38,6 +38,8 @@ Schaut euch nochmals dieses Beispiel an: https://editor.p5js.org/hzuellig/sketch
 Wir haben hier eine einfache Schleife. Die Laufzeitvariable wird für die y-Position benutzt. Damit sich das Muster auch in der x-Richtung wiederholt, wird der Befehl in der Schleife wiederholt. Das könnte man einfacher lösen! 
 Man kann Schleifen ineinander verschachteln und das möchten wir hier tun. <br/>
 Hier ein Beispiel einer doppelte Schleife. <br/>
-Schaffst du es, das erste Beispiel so umzuschreiben, dass du eine doppelte Schleife benutzt?
+Schaffst du es, das erste Beispiel so umzuschreiben, dass du eine doppelte Schleife benutzt?<br/>
+
+[download](files/doppelteSchleife.zip)
 
 ### Transformationen
