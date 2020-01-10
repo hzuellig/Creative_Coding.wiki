@@ -43,7 +43,7 @@ Schaffst du es, das erste Beispiel so umzuschreiben, dass du eine doppelte Schle
 
 
 ### Transformationen
-## Rotate
+#### Rotate
 
 Drehen geschieht in p5js indem ich nicht ein einzelnes Objekt, sondern das ganze Koordinatensystem drehe. Zuerst tönt das kompliziert, aber es hat Vorteile. Man kann so ganze Formationen gemeinsam drehen.Standardmässig passiert die Rotation des Koordinatensystems um den Nullpunkt links oben. Das bedeutet aber, dass das Objekt aus dem sichtbaren Bereich gedreht wird!
 [[images/rotation.png]]<br/>
@@ -56,13 +56,13 @@ Oder ihr lässt euch die Gradangaben mit der Funktion radians in Radians umrechn
 
 `let angabenInRadians=radians(angabenInGrad);`<br/>
 
-## Translate
+####  Translate
 Wenn ich hingegen ein Objekt um sein Zentrum drehen möchte, muss ich zuerst den Nullpunkt des Koordinatensystems verschieben. Das macht man mit dem Befehl `translate(x,y);`<br/>
 [[images/translate.png]]<br/>
-### Übung
+####  Übung
 Um wieviele Pixel müsst ihr das Koordinatensystem schieben, damit es um sein Zentrum dreht?
 [Vorlage](https://editor.p5js.org/hzuellig/sketches/d6AISSJuI)
 
-## push, pop
+####  push, pop
 
 Wenn ich das Koordinatensystem verschoben und gedreht habe, dann bleibt es so. Alle weiteren Formen werden verschoben und gedreht gezeichnet. Manchmal möchte man aber etwas drehen und dann etwas darüber zeichnen, das nicht gedreht ist. Dann speicherst du zuerst die alte Position des Koordinatensystems ab. Das machst du mit der Funktion `push();` Dann machst du deine Transformationen und zeichnest die Objekte. Um das Koordinatensystem wieder zurück auf die alte Position zu bringen, rufst du den Befehl `pop();` auf. Alle Schritte im Überblick in diesem Beispiel: https://editor.p5js.org/hzuellig/sketches/sGR3lj3o_
