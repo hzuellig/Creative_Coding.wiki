@@ -23,13 +23,21 @@ Die SVG Library https://github.com/zenozeng/p5.js-svg bietet die Möglichkeit, e
 ### Random
 [[images/annie_albers.jpg]]
 Betrachtet einmal dieses Muster von Annie Albers. https://en.wikipedia.org/wiki/Anni_Albers <br/>
-Die Lebendigkeit und Schönheit des Musters entsteht durch ein einfaches Prinzip. Die Dreiecke sind im Raster einmal von der linken oberen Ecke des Rapports und einmal von der unteren rechten Ecke her gezeichnet. Die Abfolge erscheint jedoch nicht regelmässig. Beim Programmieren gibt es keinen richtigen Zufall, aber eine Funktion, die Zufall auf Basis der Zeit simuliert. https://p5js.org/reference/#/p5/random
-Hier findet ihr ein Beispiel, das mit simuliertem Zufall arbeitet.
+Die Lebendigkeit und Schönheit des Musters entsteht durch ein einfaches Prinzip. Die Dreiecke sind im Raster einmal von der linken oberen Ecke des Rapports und einmal von der unteren rechten Ecke her gezeichnet. Die Abfolge erscheint jedoch nicht regelmässig. Beim Programmieren gibt es keinen richtigen Zufall, aber eine Funktion, die Zufall auf Basis der Zeit simuliert. https://p5js.org/reference/#/p5/random <br/>
+Hier findet ihr ein Beispiel, das mit simuliertem Zufall arbeitet. <br/>
 [download](files/random.zip)
 
 
-### Lokales Arbeiten, Atom Editor
+### Doppelte Schleifen
 
-### Doppelte Schlaufen
+Ein Vorteil von Schleifen ist, dass man eine Schleife in eine andere einbetten kann. Wir schauen uns hier die x/y Koordinaten in einem Raster aus Zeilen und Spalten an. Der Einfachheit halber ist die Breite und Höhe eines Rasterelements auf 1 gesetzt. <br/>
+[[images/doppelteSchlaufe.png]]<br/>
+In einem Flussdiagramm sieht eine verschachtelte Schleife so aus: 
+[[images/doppelteSchlaufe2.png]]<br/>
+Schaut euch nochmals dieses Beispiel an: https://editor.p5js.org/hzuellig/sketches/K3_1_a3L_
+Wir haben hier eine einfache Schleife. Die Laufzeitvariable wird für die y-Position benutzt. Damit sich das Muster auch in der x-Richtung wiederholt, wird der Befehl in der Schleife wiederholt. Das könnte man einfacher lösen! 
+Man kann Schleifen ineinander verschachteln und das möchten wir hier tun. <br/>
+Hier ein Beispiel einer doppelte Schleife. <br/>
+Schaffst du es, das erste Beispiel so umzuschreiben, dass du eine doppelte Schleife benutzt?
 
 ### Transformationen
