@@ -25,6 +25,8 @@ Die SVG Library https://github.com/zenozeng/p5.js-svg bietet die Möglichkeit, e
 Betrachtet einmal dieses Muster von Annie Albers. https://en.wikipedia.org/wiki/Anni_Albers <br/>
 Die Lebendigkeit und Schönheit des Musters entsteht durch ein einfaches Prinzip. Die Dreiecke sind im Raster einmal von der linken oberen Ecke des Rapports und einmal von der unteren rechten Ecke her gezeichnet. Die Abfolge erscheint jedoch nicht regelmässig. Beim Programmieren gibt es keinen richtigen Zufall, aber eine Funktion, die Zufall auf Basis der Zeit simuliert. https://p5js.org/reference/#/p5/random
 Hier findet ihr ein Beispiel, das mit simuliertem Zufall arbeitet.
+[download](files/random.zip)
+
 
 ### Lokales Arbeiten, Atom Editor
 
