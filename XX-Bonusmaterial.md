@@ -29,7 +29,7 @@ Hier findet ihr ein Beispiel, das mit simuliertem Zufall arbeitet. <br/>
 
 
 ### Doppelte Schleifen
-
+Video: https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s<br/><br/>
 Ein Vorteil von Schleifen ist, dass man eine Schleife in eine andere einbetten kann. Wir schauen uns hier die x/y Koordinaten in einem Raster aus Zeilen und Spalten an. Der Einfachheit halber ist die Breite und Höhe eines Rasterelements auf 1 gesetzt. <br/>
 [[images/doppelteSchlaufe.png]]<br/>
 In einem Flussdiagramm sieht eine verschachtelte Schleife so aus: 
