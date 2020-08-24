@@ -1,1 +1,1 @@
-Creative Coding 2020 F+F, Dozentin Hanna Züllig
+Creative Coding 2020 SFGZ, Dozentin Hanna Züllig
