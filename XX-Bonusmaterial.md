@@ -20,12 +20,7 @@ Manchmal ist es sinnvoll, mehrere Bedingungen auf einmal zu überprüfen. `if`-A
 Die SVG Library https://github.com/zenozeng/p5.js-svg bietet die Möglichkeit, eine vektorbasierte Datei zu exportieren. Hier findet ihr ein gezipptes Beispiel. Wichtig, zusätzlich zu p5.js müsst ihr im .html File auch noch p5.svg.js einbinden.
 [download](files/SVGExport.zip)
 
-### Random
-[[images/annie_albers.jpg]]<br/>
-Betrachtet einmal dieses Muster von Annie Albers. https://en.wikipedia.org/wiki/Anni_Albers <br/>
-Die Lebendigkeit und Schönheit des Musters entsteht durch ein einfaches Prinzip. Die Dreiecke sind im Raster einmal von der linken oberen Ecke des Rapports und einmal von der unteren rechten Ecke her gezeichnet. Die Abfolge erscheint jedoch nicht regelmässig. Beim Programmieren gibt es keinen richtigen Zufall, aber eine Funktion, die Zufall auf Basis der Zeit simuliert. https://p5js.org/reference/#/p5/random <br/>
-Hier findet ihr ein Beispiel, das mit simuliertem Zufall arbeitet. <br/>
-[download](files/random.zip)
+
 
 
 ### Doppelte Schleifen
