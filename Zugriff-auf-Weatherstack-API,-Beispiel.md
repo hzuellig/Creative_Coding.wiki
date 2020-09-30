@@ -1,13 +1,7 @@
-# Projektarbeit
-Individuelle Inputs und Unterstützung
-
-## Integration von GUI Elementen 
-
+# JSON und weatherstack API
 ***
-Selbstudium, Freiwillig:
-## JSON und weatherstack API
 
-***
+
 ## JSON Objekt
 Ein JSON Objekt ist ein sehr flexibles Datenformat. Dabei kann eine Eigenschaft einen Wert, ein weiteres Objekt, oder ein Array enthalten. Schauen wir uns ein Beispiel an, bei dem eine Eigenschaft ein weiteres Objekt enthält und ein Array enthält.<br/>
 `let person={` <br/>
